@@ -2,4 +2,5 @@
 # Note: Tkinter is included with Python on most systems
 # If Tkinter is missing on Linux, install: sudo apt-get install python3-tk
 
-# No external dependencies required - uses only Python standard library
+# For building executable
+pyinstaller>=6.0
